@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ name }} - Resume</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="resume-box">
+
+    <div class="resume-header">
+        <h1>{{ name }}</h1>
+        <div class="contact-info">
+            <p>{{ address }} | {{ phone }} | {{ email }}</p>
+            <p>LinkedIn: {{ linkedin }} | GitHub: {{ github }}</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h3 class="section-title">Professional Summary</h3>
+        <p>{{ summary }}</p>
+    </div>
+
+    <div class="section">
+        <h3 class="section-title">Education</h3>
+        <p>{{ education }}</p>
+    </div>
+
+    <div class="section">
+        <h3 class="section-title">Skills</h3>
+        <p>{{ skills }}</p>
+    </div>
+
+    <div class="section">
+        <h3 class="section-title">Projects</h3>
+        <p>{{ projects }}</p>
+    </div>
+
+    <div class="section">
+        <h3 class="section-title">Work Experience</h3>
+        <p>{{ experience }}</p>
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resume Maker</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Resume Maker - Fill Your Details</h2>
+
+    <form action="/resume" method="POST">
+
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Age:</label>
+        <input type="number" name="age" required>
+
+        <label>Email:</label>
+        <input type="email" name="email" required>
+
+        <label>Phone:</label>
+        <input type="text" name="phone" required>
+
+        <label>Address:</label>
+        <input type="text" name="address" required>
+
+        <label>LinkedIn Profile:</label>
+        <input type="text" name="linkedin">
+
+        <label>GitHub Profile:</label>
+        <input type="text" name="github">
+
+        <label>Professional Summary:</label>
+        <textarea name="summary" placeholder="Write a short summary about yourself..."></textarea>
+
+        <label>Education:</label>
+        <textarea name="education" placeholder="Enter your education details..."></textarea>
+
+        <label>Skills:</label>
+        <textarea name="skills" placeholder="List your skills..."></textarea>
+
+        <label>Projects:</label>
+        <textarea name="projects" placeholder="Describe your projects..."></textarea>
+
+        <label>Work Experience:</label>
+        <textarea name="experience" placeholder="Describe your experience..."></textarea>
+
+        <button type="submit">Generate Resume</button>
+
+    </form>
+</div>
+
+</body>
+</html>
